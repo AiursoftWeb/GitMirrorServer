@@ -62,6 +62,7 @@ public sealed class MirrorMonitoringService(MirrorMonitor monitor, MirrorMonitor
                             Title = title[..Math.Min(title.Length, 200)], Level = rule.Severity,
                             OccurredAtUtc = snapshot.FailureSince ?? snapshot.LastObserved,
                             Content = Describe(snapshot, rule, config),
+                            ReferenceUrl = "https://worknote.aiursoft.com/AlertRunbooks/GitMirrorSyncFailures.html",
                             Metadata = new JObject { ["source"] = Source, ["repositoryKey"] = snapshot.Key,
                                 ["configurationId"] = snapshot.ConfigurationId.ToString(), ["repository"] = snapshot.Repository }
                         });
