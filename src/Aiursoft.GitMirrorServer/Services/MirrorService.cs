@@ -60,11 +60,20 @@ public class MirrorService(
                     var targetService = serviceFactory.CreateGitService(
                         config.TargetType, config.TargetServer, config.TargetToken);
 
-                    var repos = (await sourceService
-                            .GetRepositoriesAsync(config.FromOrgName,
+                    var repos = (await RepositoryMirrorRetryRunner.ExecuteTransientAsync(
+                            () => sourceService.GetRepositoriesAsync(
+                                config.FromOrgName,
                                 isOrg: config.OrgOrUser.StartsWith("org", StringComparison.OrdinalIgnoreCase),
                                 includePrivate: config.IncludePrivateRepositories,
-                                includeArchived: config.IncludeArchivedRepositories))
+                                includeArchived: config.IncludeArchivedRepositories),
+                            (attempt, delay, exception) => logger.LogWarning(
+                                exception,
+                                "Attempt {Attempt}/{MaximumAttempts} failed while listing repositories for {FromOrg} -> {ToOrg}; retrying in {DelaySeconds:0} seconds",
+                                attempt,
+                                RepositoryMirrorRetryRunner.MaximumAttempts,
+                                config.FromOrgName,
+                                config.TargetOrgName,
+                                delay.TotalSeconds)))
                         .Where(r => config.IncludeArchivedRepositories || !r.Archived)
                         .Where(r => r.Visibility switch
                         {
@@ -163,6 +172,12 @@ public class MirrorService(
                                 (attempt, exception) => logger.LogError(
                                     exception,
                                     "Attempt {Attempt}/{MaximumAttempts} failed while mirroring repository {Repo}",
+                                    attempt,
+                                    RepositoryMirrorRetryRunner.MaximumAttempts,
+                                    repo.Name),
+                                logWarning: (attempt, exception) => logger.LogWarning(
+                                    exception,
+                                    "Attempt {Attempt}/{MaximumAttempts} failed while mirroring repository {Repo}; will retry",
                                     attempt,
                                     RepositoryMirrorRetryRunner.MaximumAttempts,
                                     repo.Name));

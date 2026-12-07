@@ -1,3 +1,5 @@
+using System.Net;
+using System.Net.Sockets;
 using Aiursoft.GitMirrorServer.Entities;
 using Aiursoft.GitMirrorServer.Services;
 
@@ -14,6 +16,8 @@ public class RepositoryMirrorRetryRunnerTests
         var cleanupCount = 0;
         var delays = new List<TimeSpan>();
         var logs = new List<string>();
+        var warnings = new List<(int Attempt, Exception Exception)>();
+        var errors = new List<(int Attempt, Exception Exception)>();
 
         await RepositoryMirrorRetryRunner.RunAsync(
             "example",
@@ -26,16 +30,19 @@ public class RepositoryMirrorRetryRunnerTests
             },
             () => cleanupCount++,
             logs.Add,
-            (_, _) => { },
+            (attempt, ex) => errors.Add((attempt, ex)),
             delay =>
             {
                 delays.Add(delay);
                 return Task.CompletedTask;
-            });
+            },
+            (attempt, ex) => warnings.Add((attempt, ex)));
 
         Assert.AreEqual(1, attempts);
         Assert.AreEqual(0, cleanupCount);
         Assert.AreEqual(0, delays.Count);
+        Assert.AreEqual(0, warnings.Count);
+        Assert.AreEqual(0, errors.Count);
         Assert.AreEqual(1, state.Job.SuccessCount);
         Assert.AreEqual(0, state.Job.FailureCount);
         Assert.IsTrue(state.Job.IsSuccess);
@@ -45,13 +52,15 @@ public class RepositoryMirrorRetryRunnerTests
     }
 
     [TestMethod]
-    public async Task RunAsync_TransientFailures_StopsAfterSuccessfulAttempt()
+    public async Task RunAsync_TransientFailures_LogsWarningsOnlyAndStopsAfterSuccessfulAttempt()
     {
         var state = CreateState();
         var attempts = 0;
         var cleanupCount = 0;
         var delays = new List<TimeSpan>();
         var logs = new List<string>();
+        var warnings = new List<(int Attempt, Exception Exception)>();
+        var errors = new List<(int Attempt, Exception Exception)>();
 
         await RepositoryMirrorRetryRunner.RunAsync(
             "example",
@@ -66,17 +75,20 @@ public class RepositoryMirrorRetryRunnerTests
             },
             () => cleanupCount++,
             logs.Add,
-            (_, _) => { },
+            (attempt, ex) => errors.Add((attempt, ex)),
             delay =>
             {
                 delays.Add(delay);
                 return Task.CompletedTask;
-            });
+            },
+            (attempt, ex) => warnings.Add((attempt, ex)));
 
         Assert.AreEqual(3, attempts);
         Assert.AreEqual(2, cleanupCount);
+        Assert.AreEqual(2, warnings.Count);
+        Assert.AreEqual(0, errors.Count);
         CollectionAssert.AreEqual(
-            new[] { TimeSpan.FromSeconds(1), TimeSpan.FromSeconds(2) },
+            new[] { TimeSpan.FromSeconds(5), TimeSpan.FromSeconds(10) },
             delays);
         Assert.AreEqual(1, state.Job.SuccessCount);
         Assert.AreEqual(0, state.Job.FailureCount);
@@ -87,11 +99,12 @@ public class RepositoryMirrorRetryRunnerTests
     }
 
     [TestMethod]
-    public async Task RunAsync_AllAttemptsFail_RecordsOneFailureAfterFourAttempts()
+    public async Task RunAsync_AllAttemptsFail_LogsThreeWarningsAndOneFinalError()
     {
         var state = CreateState();
         var attempts = 0;
         var cleanupCount = 0;
+        var loggedWarnings = new List<(int Attempt, Exception Exception)>();
         var loggedExceptions = new List<(int Attempt, Exception Exception)>();
         var delays = new List<TimeSpan>();
         var logs = new List<string>();
@@ -112,13 +125,16 @@ public class RepositoryMirrorRetryRunnerTests
             {
                 delays.Add(delay);
                 return Task.CompletedTask;
-            });
+            },
+            (attempt, exception) => loggedWarnings.Add((attempt, exception)));
 
         Assert.AreEqual(4, attempts);
         Assert.AreEqual(4, cleanupCount);
-        Assert.AreEqual(4, loggedExceptions.Count);
+        Assert.AreEqual(3, loggedWarnings.Count);
+        Assert.AreEqual(1, loggedExceptions.Count);
+        Assert.AreEqual(4, loggedExceptions.Single().Attempt);
         CollectionAssert.AreEqual(
-            new[] { TimeSpan.FromSeconds(1), TimeSpan.FromSeconds(2), TimeSpan.FromSeconds(4) },
+            new[] { TimeSpan.FromSeconds(5), TimeSpan.FromSeconds(10), TimeSpan.FromSeconds(20) },
             delays);
         Assert.AreEqual(0, state.Job.SuccessCount);
         Assert.AreEqual(1, state.Job.FailureCount);
@@ -185,6 +201,7 @@ public class RepositoryMirrorRetryRunnerTests
         var attempts = 0;
         var cleanups = 0;
         var delays = new List<TimeSpan>();
+        var warnings = new List<Exception>();
         var errors = new List<Exception>();
         var transient = new IOException("Remote unavailable");
 
@@ -198,12 +215,14 @@ public class RepositoryMirrorRetryRunnerTests
             {
                 delays.Add(delay);
                 return Task.CompletedTask;
-            }));
+            },
+            (_, warning) => warnings.Add(warning)));
 
         Assert.AreEqual(2, attempts);
         Assert.AreEqual(1, cleanups);
-        CollectionAssert.AreEqual(new[] { TimeSpan.FromSeconds(1) }, delays);
-        CollectionAssert.AreEqual(new Exception[] { transient }, errors);
+        CollectionAssert.AreEqual(new[] { TimeSpan.FromSeconds(5) }, delays);
+        CollectionAssert.AreEqual(new Exception[] { transient }, warnings);
+        Assert.AreEqual(0, errors.Count);
         Assert.AreEqual(2, state.Job.SuccessCount);
         Assert.AreEqual(0, state.Job.FailureCount);
         Assert.IsTrue(state.Job.IsSuccess);
@@ -217,6 +236,7 @@ public class RepositoryMirrorRetryRunnerTests
         var attempts = 0;
         var syncError = new IOException("Remote temporarily unavailable");
         var cleanupError = new IOException("Workspace still in use");
+        var warnings = new List<(int Attempt, Exception Error)>();
         var errors = new List<(int Attempt, Exception Error)>();
 
         await RepositoryMirrorRetryRunner.RunAsync("example", state.Job, state.Repository,
@@ -224,14 +244,74 @@ public class RepositoryMirrorRetryRunnerTests
             () => throw cleanupError,
             _ => { },
             (attempt, error) => errors.Add((attempt, error)),
-            _ => Task.CompletedTask);
+            _ => Task.CompletedTask,
+            (attempt, warning) => warnings.Add((attempt, warning)));
 
         Assert.AreEqual(2, attempts);
-        CollectionAssert.AreEqual(new (int, Exception)[] { (1, syncError), (1, cleanupError) }, errors);
+        CollectionAssert.AreEqual(new (int, Exception)[] { (1, syncError), (1, cleanupError) }, warnings);
+        Assert.AreEqual(0, errors.Count);
         Assert.AreEqual(1, state.Job.SuccessCount);
         Assert.AreEqual(0, state.Job.FailureCount);
         Assert.IsTrue(state.Repository.IsSuccess);
         Assert.IsNull(state.Repository.ErrorMessage);
+    }
+
+    [TestMethod]
+    public async Task ExecuteTransientAsync_RetriesConnectionRefusedUntilSuccess()
+    {
+        var attempts = 0;
+        var delays = new List<TimeSpan>();
+        var warnings = new List<int>();
+
+        var result = await RepositoryMirrorRetryRunner.ExecuteTransientAsync(
+            () =>
+            {
+                attempts++;
+                if (attempts < 3)
+                {
+                    throw new HttpRequestException(
+                        "Connection refused (gitlab.aiursoft.com:443)",
+                        new SocketException((int)SocketError.ConnectionRefused));
+                }
+
+                return Task.FromResult("ok");
+            },
+            (attempt, _, _) => warnings.Add(attempt),
+            delay =>
+            {
+                delays.Add(delay);
+                return Task.CompletedTask;
+            });
+
+        Assert.AreEqual("ok", result);
+        Assert.AreEqual(3, attempts);
+        CollectionAssert.AreEqual(new[] { 1, 2 }, warnings);
+        CollectionAssert.AreEqual(
+            new[] { TimeSpan.FromSeconds(5), TimeSpan.FromSeconds(10) },
+            delays);
+    }
+
+    [TestMethod]
+    public async Task ExecuteTransientAsync_DoesNotRetryNonTransientHttpClientErrors()
+    {
+        var attempts = 0;
+        var delays = new List<TimeSpan>();
+
+        await Assert.ThrowsAsync<HttpRequestException>(() => RepositoryMirrorRetryRunner.ExecuteTransientAsync<string>(
+            () =>
+            {
+                attempts++;
+                throw new HttpRequestException("Unauthorized", null, HttpStatusCode.Unauthorized);
+            },
+            (_, _, _) => Assert.Fail("Non-transient 401 should not trigger retry warnings."),
+            delay =>
+            {
+                delays.Add(delay);
+                return Task.CompletedTask;
+            }));
+
+        Assert.AreEqual(1, attempts);
+        Assert.AreEqual(0, delays.Count);
     }
 
     private static (MirrorJobExecution Job, MirrorRepoExecution Repository) CreateState()
