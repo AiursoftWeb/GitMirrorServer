@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Поддержка &quot;Fire-and-forget&quot; для длительных задач (например, электронные письма или ИИ), с графическим интерфейсом для управления очередями, параллельной обработкой и отменой.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Поддержка "Fire-and-forget" для длительных задач (например, электронные письма или ИИ), с графическим интерфейсом для управления очередями, параллельной обработкой и отменой.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Встроенная система управления доступом на основе ролей (RBAC) для детализированного управления разрешениями.</value>
@@ -45,7 +44,7 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Достигайте большего с Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Template — это наш окончательный выбор для корпоративных проектов! Он создан для разработчиков, легковесный, но мощный. Мы можем пропустить всю стандартную работу по аутентификации и управлению пользователями.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -76,7 +75,7 @@
     <value>Автоматический перевод с использованием ИИ на 28 языков.</value>
   </data>
   <data name="Automatically mirror your Git repositories between GitHub, GitLab, and other providers." xml:space="preserve">
-    <value>Автоматически отражайте свои репозитории Git между GitHub, GitLab и другими провайдерами.</value>
+    <value>Автоматически зеркалируйте свои репозитории Git между GitHub, GitLab и другими провайдерами.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Обработка фоновых задач</value>
@@ -97,7 +96,7 @@
     <value>Полная документация</value>
   </data>
   <data name="Configure your mirrors once, and let the server handle the rest. Runs automatically on a schedule you define." xml:space="preserve">
-    <value>Настройте свои зеркала один раз, и оставьте сервер решать всё остальное. Работает автоматически по расписанию, которое вы задаёте.</value>
+    <value>Настройте зеркала один раз, а всё остальное сервер сделает сам. Работает автоматически по заданному вами расписанию.</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Проверка согласованности</value>
@@ -111,7 +110,7 @@
   <data name="Detailed History" xml:space="preserve">
     <value>Подробная история</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Разрабатывайте исключительно в UTC, в то время как система автоматически преобразует и отображает даты в локальном времени пользователя.</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
@@ -121,7 +120,7 @@
     <value>Подготовлено для развертывания в Docker</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Готово к простому развёртыванию в Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Динамическая панель навигации</value>
@@ -174,7 +173,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Вот некоторые из ответов, которые вы, возможно, ищете.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Вот что говорят разработчики из нашего сообщества.</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
@@ -211,15 +210,15 @@
     <value>Markdown в HTML</value>
   </data>
   <data name="Mirror entire organizations or specific users. Configure intervals and storage paths easily." xml:space="preserve">
-    <value>Отразить все организации или конкретных пользователей. Легко настроить интервалы и пути хранения.</value>
+    <value>Зеркалируйте целые организации или конкретных пользователей. Легко настраивайте интервалы и пути хранения.</value>
   </data>
   <data name="Mirroring" xml:space="preserve">
-    <value>Отражение</value>
+    <value>Зеркалирование</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Модели проверяются на стороне клиента и сервера на основе аннотаций данных.</value>
   </data>
-  <data name="Monitor your mirror status with a comprehensive dashboard. See what&apos;s running, what failed, and why." xml:space="preserve">
+  <data name="Monitor your mirror status with a comprehensive dashboard. See what's running, what failed, and why." xml:space="preserve">
     <value>Наблюдайте за состоянием зеркала с помощью подробной панели управления. Узнайте, что выполняется, что завершилось с ошибкой и почему.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
@@ -273,17 +272,17 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Умные параметры переопределения конфигурации</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Умный темный режим, который адаптируется к настройкам системы пользователя.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Умный тёмный режим, который автоматически подстраивается под системные настройки пользователя.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Начать новый проект</value>
   </data>
   <data name="Start mirroring your repositories today and ensure your code is always backed up and accessible." xml:space="preserve">
-    <value>Начните отражение своих репозиториев уже сегодня и убедитесь, что ваш код всегда будет резервирован и доступен.</value>
+    <value>Начните зеркалирование своих репозиториев уже сегодня и убедитесь, что у вашего кода всегда есть резервная копия и он доступен.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Поддерживает как переменные среды, так и настройки, хранящиеся в базе данных, при этом переменные среды имеют приоритет для бесшовной замены.</value>
@@ -342,7 +341,7 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Вы можете получить поддержку сообщества через GitHub Discussions. Пожалуйста, посетите нашу</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Вам понадобятся .NET 10 SDK, npm и ваша любимая IDE, например Visual Studio или JetBrains Rider. Полное руководство по настройке вы найдёте в нашей документации.</value>
   </data>
   <data name="faster" xml:space="preserve">
@@ -351,5 +350,4 @@
   <data name="for any inquiries or to report issues." xml:space="preserve">
     <value>по любым вопросам или для сообщения о проблемах.</value>
   </data>
-
 </root>

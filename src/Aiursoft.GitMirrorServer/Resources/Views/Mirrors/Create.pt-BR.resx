@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
     <value>Aplica-se somente ao criar um repositório do GitHub inexistente. Público é o padrão. A visibilidade de destinos existentes nunca é alterada automaticamente. Destinos do GitLab continuam criando repositórios inexistentes como privados; esta opção do GitHub não se aplica a eles.</value>
   </data>
   <data name="Archived repositories are usually retired or read-only. Disabled by default. Enable this to copy their Git content too; the source archive status is not applied to the target." xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Enter the destination organization, group, or username. For a personal GitHub destination, the target token must belong to that same user." xml:space="preserve">
     <value>Informe a organização, o grupo ou o nome de usuário de destino. Para um destino pessoal no GitHub, o token de destino deve pertencer a esse mesmo usuário.</value>
   </data>
-  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account&apos;s repositories are considered." xml:space="preserve">
+  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account's repositories are considered." xml:space="preserve">
     <value>Informe o grupo, a organização ou o nome de usuário que aparece na URL do repositório, e não o nome de exibição nem a URL completa de um repositório. Serão considerados apenas os repositórios dessa conta.</value>
   </data>
   <data name="Excluding a category later, archiving a source, or changing it to Private does not delete or hide any copy already published. Review existing target repositories separately when withdrawing access." xml:space="preserve">
@@ -52,7 +51,7 @@
     <value>Para o GitLab, informe o endereço do site, como https://gitlab.example.com, sem /api/v4. Para o GitHub, use https://api.github.com.</value>
   </data>
   <data name="For GitLab, use a dedicated account with read_api and read_repository. It must be allowed to read the selected projects; Internal projects may require membership for external or service accounts. For GitHub, grant read access; Private personal repositories require a token belonging to the source user. Leave empty only for anonymous Public copies, with Internal and Private disabled. Keep the token valid for scheduled runs. The selected visibility still limits what is copied." xml:space="preserve">
-    <value>Para o GitLab, use uma conta dedicada com read_api e read_repository. Ela deve ter permissão para ler os projetos selecionados; projetos Internos podem exigir membro para contas externas ou de serviço. Para o GitHub, conceda acesso de leitura; repositórios pessoais Privados exigem um token pertencente ao usuário de origem. Deixe em branco apenas para cópias anônimas de repositórios Públicos, com Interno e Privado desativados. Mantenha o token válido para execuções agendadas. A visibilidade selecionada ainda limita o que é copiado.</value>
+    <value>Para o GitLab, use uma conta dedicada com read_api e read_repository. Ela deve ter permissão para ler os projetos selecionados; projetos Internos podem exigir que contas externas ou de serviço sejam membros. Para o GitHub, conceda acesso de leitura; repositórios pessoais Privados exigem um token pertencente ao usuário de origem. Deixe em branco apenas para cópias anônimas de repositórios Públicos, com Interno e Privado desativados. Mantenha o token válido para execuções agendadas. A visibilidade selecionada ainda limita o que é copiado.</value>
   </data>
   <data name="GitHub token instructions" xml:space="preserve">
     <value>Instruções sobre o token do GitHub</value>
@@ -147,5 +146,4 @@
   <data name="What happens after I save?" xml:space="preserve">
     <value>O que acontece depois que eu salvar?</value>
   </data>
-
 </root>

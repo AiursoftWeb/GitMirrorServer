@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="A successful mirror round resets that repository&apos;s counter and, by default, mitigates its active incidents. Final resolution remains manual." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A successful mirror round resets that repository's counter and, by default, mitigates its active incidents. Final resolution remains manual." xml:space="preserve">
     <value>一次成功的鏡像輪次會重置該儲存庫的計數器，並預設緩解其活躍事件。最終解決仍需手動處理。</value>
   </data>
-  <data name="A successful mirror round resets that repository&apos;s counter. Recovery follows the incident&apos;s current severity: by default, sev4 is resolved automatically, while sev3 and sev2 are mitigated for manual final resolution." xml:space="preserve">
+  <data name="A successful mirror round resets that repository's counter. Recovery follows the incident's current severity: by default, sev4 is resolved automatically, while sev3 and sev2 are mitigated for manual final resolution." xml:space="preserve">
     <value>一次成功的鏡像輪次會重置該儲存庫的計數器。恢復遵循事件的當前嚴重程度：預設情況下，sev4 會自動解決，而 sev3 和 sev2 則會緩解以進行手動最終解決。</value>
   </data>
   <data name="Add rule" xml:space="preserve">
@@ -58,7 +57,7 @@
     <value>連續失敗次數</value>
   </data>
   <data name="Count consecutive failed mirror rounds per repository. The most severe matching rule wins." xml:space="preserve">
-    <value>按儲存庫計算連續失敗的鏡像輪數。最嚴格的匹配規則優先。</value>
+    <value>按儲存庫計算連續失敗的鏡像輪數。嚴重程度最高的相符規則優先。</value>
   </data>
   <data name="Counters use fixed space per observed repository in process memory. Restarting begins a new count. Existing incidents are preserved until an actual successful round confirms recovery. Use one application instance for complete counts." xml:space="preserve">
     <value>計數器會在程序記憶體中為每個已觀察到的儲存庫使用固定空間。重新啟動後會重新計數。現有事件會保留，直至實際成功完成一輪並確認已恢復。若要取得完整計數，請只使用一個應用程式執行個體。</value>
@@ -127,7 +126,6 @@
     <value>目標</value>
   </data>
   <data name="The monitoring rules are invalid. Correct the JSON in Global Settings before synchronization can resume." xml:space="preserve">
-    <value>監控規則無效。請在「全局設定」中修正 JSON，同步方可恢復。</value>
+    <value>監控規則無效。請在「全域設定」中修正 JSON，同步方可恢復。</value>
   </data>
-
 </root>

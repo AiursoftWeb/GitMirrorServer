@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
     <value>仅在创建不存在的 GitHub 仓库时适用。默认设为公开。不会自动更改现有目标仓库的可见性。GitLab 目标仍会将不存在的仓库创建为私有；此 GitHub 选项不适用于 GitLab。</value>
   </data>
   <data name="Archived repositories are usually retired or read-only. Disabled by default. Enable this to copy their Git content too; the source archive status is not applied to the target." xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Enter the destination organization, group, or username. For a personal GitHub destination, the target token must belong to that same user." xml:space="preserve">
     <value>输入目标组织、群组或用户名。如果目标是个人 GitHub 账户，则目标令牌必须属于该用户。</value>
   </data>
-  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account&apos;s repositories are considered." xml:space="preserve">
+  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account's repositories are considered." xml:space="preserve">
     <value>请输入仓库 URL 中的群组、组织或用户名，而不是显示名称或完整的仓库 URL。系统仅会考虑此账户拥有的仓库。</value>
   </data>
   <data name="Excluding a category later, archiving a source, or changing it to Private does not delete or hide any copy already published. Review existing target repositories separately when withdrawing access." xml:space="preserve">
@@ -127,7 +126,7 @@
     <value>要复制的仓库</value>
   </data>
   <data name="Required only when including Private sources with Public new GitHub repositories. Confirm again on each save. Selecting Private never changes an existing Public target; mirroring refuses that target when copying Private sources. Review existing target permissions separately." xml:space="preserve">
-    <value>仅在包含 Private 来源并将新建的 GitHub 仓库设为 Public 时才需要。每次保存时都需再次确认。选择 Private 不会更改现有的 Public 目标；复制 Private 来源时，镜像操作会拒绝使用该目标。请另外检查现有目标的权限。</value>
+    <value>仅在包含私有来源并将新建的 GitHub 仓库设为公开时才需要。每次保存时都需再次确认。选择“私有”不会更改现有的“公开”目标；复制私有来源时，镜像操作会拒绝使用该目标。请另外检查现有目标的权限。</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
     <value>保存更改</value>
@@ -147,5 +146,4 @@
   <data name="What happens after I save?" xml:space="preserve">
     <value>保存后会发生什么？</value>
   </data>
-
 </root>

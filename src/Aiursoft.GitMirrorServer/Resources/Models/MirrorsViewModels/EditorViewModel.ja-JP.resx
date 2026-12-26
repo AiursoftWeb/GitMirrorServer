@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="From Organization/User" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="From Organization/User" xml:space="preserve">
     <value>元組織/ユーザー</value>
   </data>
   <data name="From Server URL" xml:space="preserve">
@@ -49,7 +48,7 @@
     <value>有効なURLを入力してください。</value>
   </data>
   <data name="Please specify if this is an Organization or a User." xml:space="preserve">
-    <value>Organization か User のどちらかを指定してください。</value>
+    <value>組織かユーザーのどちらかを指定してください。</value>
   </data>
   <data name="Source Git provider" xml:space="preserve">
     <value>ソースのGitプロバイダー</value>
@@ -91,13 +90,13 @@
     <value>ターゲットの組織名またはユーザー名</value>
   </data>
   <data name="The From Organization/User Name is required." xml:space="preserve">
-    <value>「元Organization/ユーザー名」は必須です。</value>
+    <value>「元組織/ユーザー名」は必須です。</value>
   </data>
   <data name="The From Server URL is required." xml:space="preserve">
-    <value>「From Server URL」は必須です。</value>
+    <value>「元サーバーURL」は必須です。</value>
   </data>
   <data name="The From Type is required." xml:space="preserve">
-    <value>「From Type」は必須です。</value>
+    <value>「元の種類」は必須です。</value>
   </data>
   <data name="The Target Organization Name is required." xml:space="preserve">
     <value>ターゲット組織名は必須です。</value>
@@ -114,5 +113,4 @@
   <data name="Visibility of new GitHub repositories" xml:space="preserve">
     <value>新しい GitHub リポジトリの公開設定</value>
   </data>
-
 </root>

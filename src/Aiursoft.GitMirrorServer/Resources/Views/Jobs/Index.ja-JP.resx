@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>操作</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
@@ -43,13 +42,13 @@
     <value>ジョブ名</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>最終実行</value>
+    <value>直近の実行</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>バックグラウンドのジョブキューとその実行状態を監視および管理します。</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>バックグラウンドジョブキューを監視および管理します。登録されたジョブを手動でトリガーするか、スケジューラーに自動実行させます。</value>
+    <value>バックグラウンドジョブキューを監視および管理します。登録されたジョブを手動でトリガーするか、スケジューラーに自動的に実行させます。</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>未実行</value>
@@ -85,7 +84,7 @@
     <value>キュー登録日時</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>最近の実行履歴</value>
+    <value>直近の実行履歴</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>登録済みジョブ</value>
@@ -97,10 +96,9 @@
     <value>成功</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>今すぐトリガー</value>
+    <value>今すぐ実行</value>
   </data>
   <data name="last hour" xml:space="preserve">
     <value>過去1時間</value>
   </data>
-
 </root>
