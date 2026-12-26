@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=".NET Version" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=".NET Version" xml:space="preserve">
     <value>.NET バージョン</value>
   </data>
-  <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
+  <data name="An overview of the application's server environment, process, and current request context." xml:space="preserve">
     <value>アプリケーションのサーバー環境、プロセス、および現在のリクエストコンテキストの概要。</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>アプリケーションを再起動してもよろしいですか？この操作は元に戻せず、すべてのアクティブな接続が終了します。</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>CPUアーキテクチャ</value>
+    <value>CPU アーキテクチャ</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>CPU コア数</value>
@@ -52,7 +51,7 @@
     <value>データベースマイグレーション</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>データベーステーブル数</value>
+    <value>データベーステーブルの件数</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>ディレクトリ</value>
@@ -64,7 +63,7 @@
     <value>環境</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>GCメモリ</value>
+    <value>GC メモリ</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>GC モード</value>
@@ -94,7 +93,7 @@
     <value>メソッド</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>マイグレーション</value>
+    <value>移行</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>パス</value>
@@ -180,5 +179,4 @@
   <data name="Yes, Restart Now" xml:space="preserve">
     <value>はい、今すぐ再起動</value>
   </data>
-
 </root>

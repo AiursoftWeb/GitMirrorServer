@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Back to History" xml:space="preserve">
-    <value>Retour à l&apos;historique</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Back to History" xml:space="preserve">
+    <value>Retour à l'historique</value>
   </data>
-  <data name="Copy Log" xml:space="preserve">
+  <data name="Copy log" xml:space="preserve">
     <value>Copier le journal</value>
   </data>
   <data name="Copy failed. Select the log text and copy it manually." xml:space="preserve">
@@ -40,7 +39,7 @@
     <value>Échecs</value>
   </data>
   <data name="Job Details" xml:space="preserve">
-    <value>Détails de l&apos;emploi</value>
+    <value>Détails de la tâche</value>
   </data>
   <data name="Job Error" xml:space="preserve">
     <value>Erreur de tâche</value>
@@ -58,16 +57,16 @@
     <value>Journaux</value>
   </data>
   <data name="Mirror run results" xml:space="preserve">
-    <value>Résultats d&apos;exécution du miroir</value>
+    <value>Résultats d'exécution du miroir</value>
   </data>
   <data name="No repository results have been recorded for this run." xml:space="preserve">
-    <value>Aucun résultat de dépôt n&apos;a été enregistré pour cette exécution.</value>
+    <value>Aucun résultat de dépôt n'a été enregistré pour cette exécution.</value>
   </data>
   <data name="Repository results" xml:space="preserve">
     <value>Résultats des dépôts</value>
   </data>
   <data name="Run error" xml:space="preserve">
-    <value>Erreur d&apos;exécution</value>
+    <value>Erreur d'exécution</value>
   </data>
   <data name="Running" xml:space="preserve">
     <value>En cours</value>
@@ -96,5 +95,4 @@
   <data name="Total repositories" xml:space="preserve">
     <value>Total des dépôts</value>
   </data>
-
 </root>

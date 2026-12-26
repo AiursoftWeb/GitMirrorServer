@@ -2,7 +2,6 @@
 @using Aiursoft.GitMirrorServer.Authorization
 @using Microsoft.AspNetCore.Authorization
 @inject IAuthorizationService AuthorizationService
-@inject IViewLocalizer Localizer
 @{
     var canManage = (await AuthorizationService.AuthorizeAsync(User, AppPermissionNames.CanManageMirrorTargets)).Succeeded;
 }

@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=".NET Version" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=".NET Version" xml:space="preserve">
     <value>إصدار .NET</value>
   </data>
-  <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
+  <data name="An overview of the application's server environment, process, and current request context." xml:space="preserve">
     <value>نظرة عامة على بيئة الخادم للتطبيق، وعملية التشغيل، وسياق الطلب الحالي.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>هل أنت متأكد أنك تريد إعادة تشغيل التطبيق؟ هذا الإجراء لا يمكن التراجع عنه وسيؤدي إلى إنهاء جميع الاتصالات النشطة.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>هيكلية وحدة المعالجة المركزية</value>
+    <value>بنية المعالج</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>أنوية وحدة المعالجة المركزية</value>
@@ -49,7 +48,7 @@
     <value>منطقة الخطر</value>
   </data>
   <data name="Database Migrations" xml:space="preserve">
-    <value>هجرة قاعدة البيانات</value>
+    <value>ترحيلات قاعدة البيانات</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
     <value>عدد جداول قاعدة البيانات</value>
@@ -64,13 +63,13 @@
     <value>البيئة</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
-    <value>ذاكرة GC</value>
+    <value>ذاكرة وحدة تجميع القمامة</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
     <value>وضع جامع القمامة</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>عدد المقابض</value>
+    <value>عدد المقابض (Handles)</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>رأس</value>
@@ -118,7 +117,7 @@
     <value>IP البعيد</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
-    <value>البورت البعيد</value>
+    <value>المنفذ البعيد</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
     <value>رؤوس HTTP للطلب</value>
@@ -166,7 +165,7 @@
     <value>عدد الخيوط</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>وقت التشغيل</value>
+    <value>مدة التشغيل</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>اسم المستخدم</value>
@@ -180,5 +179,4 @@
   <data name="Yes, Restart Now" xml:space="preserve">
     <value>نعم، أعد التشغيل الآن</value>
   </data>
-
 </root>

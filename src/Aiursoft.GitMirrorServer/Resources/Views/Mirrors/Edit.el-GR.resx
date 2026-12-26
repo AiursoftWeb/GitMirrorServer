@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
     <value>Ισχύει μόνο κατά τη δημιουργία ενός GitHub αποθετηρίου που δεν υπάρχει. Η προεπιλογή είναι Δημόσιο. Η ορατότητα των υπαρχόντων αποθετηρίων προορισμού δεν αλλάζει ποτέ αυτόματα. Οι προορισμοί GitLab εξακολουθούν να δημιουργούν τα αποθετήρια που δεν υπάρχουν ως Ιδιωτικά· αυτή η επιλογή του GitHub δεν ισχύει γι’ αυτούς.</value>
   </data>
   <data name="Archived repositories are usually retired or read-only. Disabled by default. Enable this to copy their Git content too; the source archive status is not applied to the target." xml:space="preserve">
@@ -39,11 +38,11 @@
   <data name="Enter the destination organization, group, or username. For a personal GitHub destination, the target token must belong to that same user." xml:space="preserve">
     <value>Εισάγετε τον προορισμό οργάνωσης, ομάδας ή όνομα χρήστη. Για έναν προσωπικό προορισμό GitHub, το token προορισμού πρέπει να ανήκει στον ίδιο χρήστη.</value>
   </data>
-  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account&apos;s repositories are considered." xml:space="preserve">
-    <value>Εισαγάγετε το όνομα ομάδας, οργάνωσης ή χρήστη από το URL αποθετηρίου, όχι το οπτικό όνομα ή ένα πλήρες URL αποθετηρίου. Λάβονται υπόψη μόνο τα αποθετήρια αυτού του λογαριασμού.</value>
+  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account's repositories are considered." xml:space="preserve">
+    <value>Εισαγάγετε το όνομα ομάδας, οργανισμού ή χρήστη από το URL αποθετηρίου, όχι το εμφανιζόμενο όνομα ή ένα πλήρες URL αποθετηρίου. Λαμβάνονται υπόψη μόνο τα αποθετήρια αυτού του λογαριασμού.</value>
   </data>
   <data name="Excluding a category later, archiving a source, or changing it to Private does not delete or hide any copy already published. Review existing target repositories separately when withdrawing access." xml:space="preserve">
-    <value>Το αποκλεισμός μιας κατηγορίας αργότερα, η αρχικοποίηση μιας πηγής ή η αλλαγή της σε Ιδιωτική δεν διαγράφει ή κρύβει κανένα αντίγραφο που έχει ήδη δημοσιευτεί. Ελέγξτε ξεχωριστά τα υπάρχοντα αποθετήρια προορισμού κατά τον εκτοπισμό πρόσβασης.</value>
+    <value>Ο αποκλεισμός μιας κατηγορίας αργότερα, η αρχειοθέτηση μιας πηγής ή η αλλαγή της σε Ιδιωτική δεν διαγράφει ούτε αποκρύπτει κανένα αντίγραφο που έχει ήδη δημοσιευτεί. Ελέγξτε ξεχωριστά τα υπάρχοντα αποθετήρια προορισμού κατά την ανάκληση πρόσβασης.</value>
   </data>
   <data name="For GitHub, use https://api.github.com. For GitLab, enter the website address without /api/v4." xml:space="preserve">
     <value>Για το GitHub, χρησιμοποιήστε το https://api.github.com. Για το GitLab, εισαγάγετε τη διεύθυνση του ιστότοπου χωρίς το /api/v4.</value>
@@ -100,7 +99,7 @@
     <value>Βοήθεια: ορατότητα προορισμού</value>
   </data>
   <data name="Internal (GitLab only): authenticated users allowed by your GitLab instance can read the source. Selecting this with a Public GitHub target publishes the copied code to everyone on the internet. Internal is an access level, not an open-source license; only publish content you are authorized to share." xml:space="preserve">
-    <value>Εσωτερικά (μόνο GitLab): οι επαληθευμένοι χρήστες που επιτρέπονται από την περιγραφή GitLab σας μπορούν να διαβάσουν τον κώδικα πηγής. Η επιλογή αυτής της δυνατότητας με έναν δημόσιο προορισμό GitHub δημοσιεύει τον αντιγραμμένο κώδικα σε όλους στο διαδίκτυο. Το «Εσωτερικό» είναι ένα επίπεδο πρόσβασης και όχι μια άδεια ανοιχτού κώδικα; δημοσιεύστε μόνο περιεχόμενο για το οποίο έχετε εξουσιοδότηση να το μοιραστείτε.</value>
+    <value>Εσωτερικά (μόνο GitLab): οι πιστοποιημένοι χρήστες που επιτρέπονται από την εγκατάσταση GitLab σας μπορούν να διαβάσουν τον κώδικα πηγής. Η επιλογή αυτής της δυνατότητας με έναν δημόσιο προορισμό GitHub δημοσιεύει τον αντιγραμμένο κώδικα σε όλους στο διαδίκτυο. Το «Εσωτερικό» είναι ένα επίπεδο πρόσβασης και όχι μια άδεια ανοιχτού κώδικα· δημοσιεύστε μόνο περιεχόμενο για το οποίο έχετε εξουσιοδότηση να το μοιραστείτε.</value>
   </data>
   <data name="Mirroring force-pushes source branches and tags. Use a dedicated target: independent changes there may be overwritten. Issues, merge requests, permissions, and project settings are not copied." xml:space="preserve">
     <value>Ο συγχρονισμός αντικατοπτρισμού προωθεί με force-push τους κλάδους και τις ετικέτες της πηγής. Χρησιμοποιήστε έναν αποκλειστικό προορισμό: ανεξάρτητες αλλαγές εκεί ενδέχεται να αντικατασταθούν. Τα issues, τα αιτήματα συγχώνευσης, τα δικαιώματα και οι ρυθμίσεις του έργου δεν αντιγράφονται.</value>
@@ -121,13 +120,13 @@
     <value>Δημόσιο: οποιοσδήποτε μπορεί να διαβάσει τον πηγαίο κώδικα χωρίς να συνδεθεί.</value>
   </data>
   <data name="Public: anyone on the internet can read the copy" xml:space="preserve">
-    <value>Δημόσιο: οποιοςδήποτε στο διαδίκτυο μπορεί να διαβάσει το αντίγραφο</value>
+    <value>Δημόσιο: οποιοσδήποτε στο διαδίκτυο μπορεί να διαβάσει το αντίγραφο</value>
   </data>
   <data name="Repositories to copy" xml:space="preserve">
     <value>Αποθετήρια προς αντιγραφή</value>
   </data>
   <data name="Required only when including Private sources with Public new GitHub repositories. Confirm again on each save. Selecting Private never changes an existing Public target; mirroring refuses that target when copying Private sources. Review existing target permissions separately." xml:space="preserve">
-    <value>Απαιτείται μόνο όταν συμπεριλαμβάνονται ιδιωτικές πηγές με δημόσια νέα αποθετήρια GitHub. Επιβεβαιώστε ξανά σε κάθε αποθήκευση. Η επιλογή «Ιδιωτικό» δεν αλλάζει ποτέ έναν υπάρχοντα δημόσιο προορισμό· η ανακλόνιση απορρίπτει αυτόν τον προορισμό κατά το αντίγραφο ιδιωτικών πηγών. Ελέγξτε ξεχωριστά τα δικαιώματα των υπάρχοντων προορισμών.</value>
+    <value>Απαιτείται μόνο όταν συμπεριλαμβάνονται ιδιωτικές πηγές με δημόσια νέα αποθετήρια GitHub. Επιβεβαιώστε ξανά σε κάθε αποθήκευση. Η επιλογή «Ιδιωτικό» δεν αλλάζει ποτέ έναν υπάρχοντα δημόσιο προορισμό· ο αντικατοπτρισμός απορρίπτει αυτόν τον προορισμό κατά την αντιγραφή ιδιωτικών πηγών. Ελέγξτε ξεχωριστά τα δικαιώματα των υπαρχόντων προορισμών.</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
     <value>Αποθήκευση αλλαγών</value>
@@ -147,5 +146,4 @@
   <data name="What happens after I save?" xml:space="preserve">
     <value>Τι συμβαίνει αφού αποθηκεύσω;</value>
   </data>
-
 </root>

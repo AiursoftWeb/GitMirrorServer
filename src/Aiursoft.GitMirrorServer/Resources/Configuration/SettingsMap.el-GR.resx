@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
     <value>Ο σύνδεσμος προς την αρχική σελίδα της εταιρείας.</value>
   </data>
   <data name="A dedicated application key with query, create, change severity and mitigate permissions." xml:space="preserve">
@@ -37,7 +36,7 @@
     <value>Σημείο πρόσβασης AlertCenter</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτρέψτε στον Χρήστη να Τροποποιήσει το Παρασκήνιο Όνομα</value>
+    <value>Να Επιτρέπεται στον Χρήστη η Αλλαγή Ψευδωνύμου</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
@@ -61,7 +60,7 @@
     <value>Δημόσια διεύθυνση URL του GitMirrorServer</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Αριθμός ΕΙΠ</value>
+    <value>Αριθμός ICP</value>
   </data>
   <data name="JSON monitoring rules. Use the AlertCenter monitoring page to edit them." xml:space="preserve">
     <value>Κανόνες παρακολούθησης JSON. Χρησιμοποιήστε τη σελίδα παρακολούθησης του AlertCenter για να τους επεξεργαστείτε.</value>
@@ -91,19 +90,18 @@
     <value>Ο αριθμός άδειας ICP για χρήστες της κυρίως Κίνας. Αφήστε κενό για να κρυφτεί.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Το όνομα της εταιρείας που εμφανίζεται στον ποδόσκαλο.</value>
+    <value>Το όνομα της εταιρείας που εμφανίζεται στο υποσέλιδο.</value>
   </data>
   <data name="The interval in minutes between automatic mirror jobs." xml:space="preserve">
     <value>Ο χρονικός διάστημα σε λεπτά μεταξύ των αυτόματων εργασιών αντικατοπτρισμού.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και στον πόδα. Υποστηρίζει jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Το όνομα του έργου που εμφανίζεται στον προβολέα</value>
+    <value>Το όνομα του έργου που εμφανίζεται στο frontend.</value>
   </data>
   <data name="The public HTTP(S) base URL used in incident descriptions." xml:space="preserve">
     <value>Η δημόσια βασική διεύθυνση URL HTTP(S) που χρησιμοποιείται στις περιγραφές περιστατικών.</value>
   </data>
-
 </root>

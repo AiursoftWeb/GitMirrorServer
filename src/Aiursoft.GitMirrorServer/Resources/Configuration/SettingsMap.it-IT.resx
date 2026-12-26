@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
     <value>Il collegamento alla pagina principale del marchio.</value>
   </data>
   <data name="A dedicated application key with query, create, change severity and mitigate permissions." xml:space="preserve">
@@ -31,13 +30,13 @@
     <value>Dopo un ciclo di sincronizzazione completato correttamente, applicare l’azione di ripristino configurata per la gravità dell’incidente corrente.</value>
   </data>
   <data name="AlertCenter application API key" xml:space="preserve">
-    <value>Chiave API dell&apos;applicazione AlertCenter</value>
+    <value>Chiave API dell'applicazione AlertCenter</value>
   </data>
   <data name="AlertCenter endpoint" xml:space="preserve">
     <value>Endpoint di AlertCenter</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Consenti all&apos;utente di modificare il soprannome</value>
+    <value>Consenti all'utente di modificare il soprannome</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Consenti agli utenti di modificare il proprio nickname nella pagina di gestione del profilo.</value>
@@ -85,7 +84,7 @@
     <value>Sincronizza gli incidenti dei mirror dei repository con AlertCenter.</value>
   </data>
   <data name="The HTTP(S) base URL of AlertCenter." xml:space="preserve">
-    <value>L&apos;URL base HTTP(S) di AlertCenter.</value>
+    <value>L'URL base HTTP(S) di AlertCenter.</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Il numero di licenza ICP per gli utenti della Cina continentale. Lasciare vuoto per nascondere.</value>
@@ -94,16 +93,15 @@
     <value>Il nome del marchio visualizzato nel piè di pagina.</value>
   </data>
   <data name="The interval in minutes between automatic mirror jobs." xml:space="preserve">
-    <value>L&apos;intervallo in minuti tra i compiti automatici di mirror.</value>
+    <value>L'intervallo in minuti tra i compiti automatici di mirror.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Il logo del progetto visualizzato nella navbar e nel footer. Supporta jpg, png, svg.</value>
+    <value>Il logo del progetto visualizzato nella barra di navigazione e nel piè di pagina. Supporta jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Il nome del progetto visualizzato nel frontend.</value>
   </data>
   <data name="The public HTTP(S) base URL used in incident descriptions." xml:space="preserve">
-    <value>L&apos;URL di base pubblica HTTP(S) utilizzato nelle descrizioni degli incidenti.</value>
+    <value>L'URL di base pubblica HTTP(S) utilizzato nelle descrizioni degli incidenti.</value>
   </data>
-
 </root>

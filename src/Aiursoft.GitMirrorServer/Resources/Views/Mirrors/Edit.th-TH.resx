@@ -1,28 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Applies only when creating a missing GitHub repository. Public is the default. Existing target visibility is never changed automatically. GitLab targets continue to create missing repositories as Private; this GitHub option does not apply to them." xml:space="preserve">
     <value>ใช้ได้เฉพาะเมื่อสร้างที่เก็บโค้ด GitHub ที่ยังไม่มีอยู่ ค่าเริ่มต้นคือสาธารณะ การมองเห็นของที่เก็บโค้ดปลายทางที่มีอยู่จะไม่ถูกเปลี่ยนโดยอัตโนมัติ ปลายทาง GitLab ยังคงสร้างที่เก็บโค้ดที่ขาดหายไปในรูปแบบส่วนตัว ตัวเลือก GitHub นี้ไม่ใช้กับ GitLab</value>
   </data>
   <data name="Archived repositories are usually retired or read-only. Disabled by default. Enable this to copy their Git content too; the source archive status is not applied to the target." xml:space="preserve">
-    <value>รีพอสิทอรีที่ถูกรายการเก็บถาวรโดยทั่วไปจะถูกระงับการใช้งานหรือเป็นแบบอ่านอย่างเดียว ปิดใช้งานไว้โดยค่าเริ่มต้น เปิดใช้งานตัวเลือกนี้เพื่อคัดลอกเนื้อหา Git ของรีพอสิทอรีเหล่านี้ด้วยเช่นกัน; สถานะการเก็บถาวรของรีพอสิทอรีต้นทางจะไม่ถูกนำไปใช้กับรีพอสิทอรีปลายทาง</value>
+    <value>รีโพซิทอรีที่ถูกเก็บถาวรโดยทั่วไปจะถูกระงับการใช้งานหรือเป็นแบบอ่านอย่างเดียว ปิดใช้งานไว้โดยค่าเริ่มต้น เปิดใช้งานตัวเลือกนี้เพื่อคัดลอกเนื้อหา Git ของรีโพซิทอรีเหล่านี้ด้วยเช่นกัน สถานะการเก็บถาวรของรีโพซิทอรีต้นทางจะไม่ถูกนำไปใช้กับรีโพซิทอรีปลายทาง</value>
   </data>
   <data name="Back to List" xml:space="preserve">
     <value>กลับไปยังรายการ</value>
@@ -39,7 +38,7 @@
   <data name="Enter the destination organization, group, or username. For a personal GitHub destination, the target token must belong to that same user." xml:space="preserve">
     <value>กรอกชื่อองค์กร กลุ่ม หรือชื่อผู้ใช้ปลายทาง หากปลายทางเป็นบัญชี GitHub ส่วนบุคคล โทเค็นปลายทางต้องเป็นของผู้ใช้รายเดียวกัน</value>
   </data>
-  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account&apos;s repositories are considered." xml:space="preserve">
+  <data name="Enter the group, organization, or username from the repository URL, not the display name or a complete repository URL. Only this account's repositories are considered." xml:space="preserve">
     <value>กรอกชื่อกลุ่ม องค์กร หรือชื่อผู้ใช้จาก URL ของ repository ไม่ใช่ชื่อที่แสดงหรือ URL repository เต็ม โดยจะพิจารณาเฉพาะ repository ของบัญชีนี้เท่านั้น</value>
   </data>
   <data name="Excluding a category later, archiving a source, or changing it to Private does not delete or hide any copy already published. Review existing target repositories separately when withdrawing access." xml:space="preserve">
@@ -103,7 +102,7 @@
     <value>ภายใน (เฉพาะ GitLab): ผู้ใช้ที่ลงชื่อเข้าใช้และได้รับอนุญาตจากอินสแตนซ์ GitLab ของคุณสามารถอ่านซอร์สได้ หากเลือกตัวเลือกนี้ร่วมกับ GitHub ปลายทางที่เป็นสาธารณะ โค้ดที่คัดลอกจะเผยแพร่ให้ทุกคนบนอินเทอร์เน็ตเข้าถึงได้ Internal เป็นระดับการเข้าถึง ไม่ใช่ใบอนุญาตโอเพนซอร์ส โปรดเผยแพร่เฉพาะเนื้อหาที่คุณได้รับอนุญาตให้แบ่งปันเท่านั้น</value>
   </data>
   <data name="Mirroring force-pushes source branches and tags. Use a dedicated target: independent changes there may be overwritten. Issues, merge requests, permissions, and project settings are not copied." xml:space="preserve">
-    <value>การทำมิเรอร์จะบังคับพุชบร랜ชและแท็กจากต้นทางไปยังปลายทาง ควรใช้ปลายทางเฉพาะสำหรับการนี้ เพราะการเปลี่ยนแปลงที่ทำแยกต่างหากในปลายทางอาจถูกเขียนทับ โดยจะไม่มีการคัดลอก Issues, merge requests, สิทธิ์ และการตั้งค่าโปรเจกต์</value>
+    <value>การทำมิเรอร์จะบังคับพุชแบรนช์และแท็กจากต้นทางไปยังปลายทาง ควรใช้ปลายทางเฉพาะสำหรับการนี้ เพราะการเปลี่ยนแปลงที่ทำแยกต่างหากในปลายทางอาจถูกเขียนทับ โดยจะไม่มีการคัดลอก Issues, merge requests, สิทธิ์ และการตั้งค่าโปรเจกต์</value>
   </data>
   <data name="Organization / GitLab group" xml:space="preserve">
     <value>องค์กร / กลุ่ม GitLab</value>
@@ -127,7 +126,7 @@
     <value>รีพอสิตารีที่จะคัดลอก</value>
   </data>
   <data name="Required only when including Private sources with Public new GitHub repositories. Confirm again on each save. Selecting Private never changes an existing Public target; mirroring refuses that target when copying Private sources. Review existing target permissions separately." xml:space="preserve">
-    <value>จำเป็นเฉพาะเมื่อรวมแหล่งข้อมูลแบบ Private กับคลัง GitHub ใหม่แบบ Public ยืนยันอีกครั้งในการบันทึกทุกครั้ง การเลือก Private จะไม่เปลี่ยนแปลงเป้าหมายแบบ Public ที่มีอยู่เดิม; การทำมิร์roring จะปฏิเสธเป้าหมายนั้นเมื่อคัดลอกแหล่งข้อมูลแบบ Private ตรวจสอบสิทธิ์ของเป้าหมายที่มีอยู่เดิมแยกต่างหาก</value>
+    <value>จำเป็นเฉพาะเมื่อรวมแหล่งข้อมูลแบบ Private กับคลัง GitHub ใหม่แบบ Public ยืนยันอีกครั้งในการบันทึกทุกครั้ง การเลือก Private จะไม่เปลี่ยนแปลงเป้าหมายแบบ Public ที่มีอยู่เดิม การทำมิเรอร์จะปฏิเสธเป้าหมายนั้นเมื่อคัดลอกแหล่งข้อมูลแบบ Private โปรดตรวจสอบสิทธิ์ของเป้าหมายที่มีอยู่เดิมแยกต่างหาก</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
     <value>บันทึกการเปลี่ยนแปลง</value>
@@ -142,10 +141,9 @@
     <value>เป้าหมาย</value>
   </data>
   <data name="Use a separate target token that can create repositories in the destination account and push their Git contents. For a GitHub fine-grained token, allow repository creation (Administration: write) and Contents: write; include Workflows: write if copying workflow files. Your organization may also require token approval or SSO authorization. Source read permissions alone are not enough." xml:space="preserve">
-    <value>ใช้โทเคนปลายทางแยกต่างหากที่สามารถสร้างรีพอสิทอรีในบัญชีปลายทางและpushเนื้อหา Git ของรีพอสิทอรีเหล่านั้นได้ สำหรับโทเคนละเอียด (fine-grained token) ของ GitHub ให้อนุญาตการสร้างรีพอสิทอรี (Administration: write) และ Contents: write รวมถึง Workflows: write หากกำลังคัดลอกไฟล์เวิร์กโฟลว์ องค์กรของคุณอาจต้องมีการอนุมัติโทเคนหรือการรับรองสิทธิ์ SSO ด้วย สิทธิ์การอ่านจากแหล่งข้อมูลเพียงอย่างเดียวไม่เพียงพอ</value>
+    <value>ใช้โทเคนปลายทางแยกต่างหากที่สามารถสร้างรีโพซิทอรีในบัญชีปลายทางและ push เนื้อหา Git ของรีโพซิทอรีเหล่านั้นได้ สำหรับโทเคนละเอียด (fine-grained token) ของ GitHub ให้อนุญาตการสร้างรีโพซิทอรี (Administration: write) และ Contents: write รวมถึง Workflows: write หากกำลังคัดลอกไฟล์เวิร์กโฟลว์ องค์กรของคุณอาจต้องมีการอนุมัติโทเคนหรือการรับรองสิทธิ์ SSO ด้วย สิทธิ์การอ่านจากแหล่งข้อมูลเพียงอย่างเดียวไม่เพียงพอ</value>
   </data>
   <data name="What happens after I save?" xml:space="preserve">
     <value>เกิดอะไรขึ้นหลังจากฉันบันทึก?</value>
   </data>
-
 </root>

@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>品牌主頁的連結</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
+    <value>品牌主頁的連結。</value>
   </data>
   <data name="A dedicated application key with query, create, change severity and mitigate permissions." xml:space="preserve">
     <value>一個具有查詢、建立、更改嚴重程度及緩解權限的專用應用程式金鑰。</value>
@@ -28,7 +27,7 @@
     <value>專用應用程式金鑰，具有查詢、建立、更改嚴重程度、緩解及解決問題的權限。</value>
   </data>
   <data name="After a successful mirror round, apply the configured recovery action for the current incident severity." xml:space="preserve">
-    <value>成功完成一輪鏡像同步後，請根據目前事故的嚴重程度，執行已設定的復原動作。</value>
+    <value>成功完成一輪鏡像同步後，根據目前事故的嚴重程度自動執行已設定的復原動作。</value>
   </data>
   <data name="AlertCenter application API key" xml:space="preserve">
     <value>AlertCenter 應用程式 API 金鑰</value>
@@ -76,7 +75,7 @@
     <value>鏡像輪次成功後自動緩解。最終解決仍需手動處理。</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>項目圖示</value>
+    <value>項目標誌</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>項目名稱</value>
@@ -85,19 +84,19 @@
     <value>將儲存庫鏡像事件與 AlertCenter 同步。</value>
   </data>
   <data name="The HTTP(S) base URL of AlertCenter." xml:space="preserve">
-    <value>AlertCenter 嘅 HTTP(S) 基本 URL。</value>
+    <value>AlertCenter 的 HTTP(S) 基本 URL。</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>適用於中國內地用戶的ICP許可證編號。留空則隱藏。</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>顯示於頁尾的品牌名稱</value>
+    <value>顯示於頁尾的品牌名稱。</value>
   </data>
   <data name="The interval in minutes between automatic mirror jobs." xml:space="preserve">
     <value>自動鏡像作業之間的間隔（分鐘）</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>項目標誌會顯示於導航列及頁腳。支援 jpg、png、svg 格式。</value>
+    <value>項目圖標顯示於導航列及頁腳。支援 jpg、png、svg 格式。</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>項目在前端顯示的名稱。</value>
@@ -105,5 +104,4 @@
   <data name="The public HTTP(S) base URL used in incident descriptions." xml:space="preserve">
     <value>用於事件描述中的公用 HTTP(S) 基礎 URL。</value>
   </data>
-
 </root>

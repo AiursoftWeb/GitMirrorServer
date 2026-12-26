@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Allowed Extensions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Allowed Extensions" xml:space="preserve">
     <value>الامتدادات المسموح بها</value>
   </data>
   <data name="Choice Options" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>الوصف</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>تم الإعداد</value>
+    <value>تم التهيئة</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>مُعدّل بواسطة الإعدادات</value>
@@ -40,7 +39,7 @@
     <value>المفتاح</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>الحجم الأقصى (ميجابايت)</value>
+    <value>الحد الأقصى للحجم (ميجابايت)</value>
   </data>
   <data name="Max Size In Mb" xml:space="preserve">
     <value>الحد الأقصى للحجم بالميغابايت</value>
@@ -49,10 +48,10 @@
     <value>الاسم</value>
   </data>
   <data name="Subfolder" xml:space="preserve">
-    <value>مجلد فرعي</value>
+    <value>المجلد الفرعي</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>حقل {0} مطلوب.</value>
+    <value>الحقل {0} مطلوب.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>النوع</value>
@@ -60,5 +59,4 @@
   <data name="Value" xml:space="preserve">
     <value>القيمة</value>
   </data>
-
 </root>

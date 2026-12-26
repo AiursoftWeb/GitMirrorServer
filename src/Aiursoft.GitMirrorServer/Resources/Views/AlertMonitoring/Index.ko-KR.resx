@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="A successful mirror round resets that repository&apos;s counter and, by default, mitigates its active incidents. Final resolution remains manual." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A successful mirror round resets that repository's counter and, by default, mitigates its active incidents. Final resolution remains manual." xml:space="preserve">
     <value>성공적인 미러 라운드는 해당 저장소의 카운터를 리셋하고, 기본적으로 활성 인시던트를 완화합니다. 최종 해결은 수동으로 유지됩니다.</value>
   </data>
-  <data name="A successful mirror round resets that repository&apos;s counter. Recovery follows the incident&apos;s current severity: by default, sev4 is resolved automatically, while sev3 and sev2 are mitigated for manual final resolution." xml:space="preserve">
+  <data name="A successful mirror round resets that repository's counter. Recovery follows the incident's current severity: by default, sev4 is resolved automatically, while sev3 and sev2 are mitigated for manual final resolution." xml:space="preserve">
     <value>미러링 라운드가 성공하면 해당 저장소의 카운터가 초기화됩니다. 복구 처리는 인시던트의 현재 심각도에 따라 달라집니다. 기본적으로 sev4는 자동으로 해결되고, sev3 및 sev2는 완전한 해결을 위해 수동 처리가 필요하도록 완화됩니다.</value>
   </data>
   <data name="Add rule" xml:space="preserve">
@@ -121,7 +120,7 @@
     <value>원본</value>
   </data>
   <data name="Synchronization is disabled or an application API key is missing. Configure the AlertCenter connection in Global Settings." xml:space="preserve">
-    <value>동기가 비활성화되어 있거나 애플리케이션 API 키가 없습니다. 전역 설정에서 AlertCenter 연결을 구성하세요.</value>
+    <value>동기화가 비활성화되어 있거나 애플리케이션 API 키가 없습니다. 전역 설정에서 AlertCenter 연결을 구성하세요.</value>
   </data>
   <data name="Target" xml:space="preserve">
     <value>대상</value>
@@ -129,5 +128,4 @@
   <data name="The monitoring rules are invalid. Correct the JSON in Global Settings before synchronization can resume." xml:space="preserve">
     <value>모니터링 규칙이 올바르지 않습니다. 동기화를 재개하려면 전역 설정에서 JSON을 수정하세요.</value>
   </data>
-
 </root>

@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Υποστήριξη &quot;Fire-and-forget&quot; για μακροχρόνιες εργασίες (όπως email ή AI), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Υποστήριξη "Fire-and-forget" για μακροχρόνιες εργασίες (όπως email ή AI), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Ένα ενσωματωμένο σύστημα Ελέγχου Πρόσβασης Βάσει Ρόλων (RBAC) για λεπτομερή διαχείριση δικαιωμάτων.</value>
@@ -37,7 +36,7 @@
     <value>Μια σύγχρονη, πλούσια σε λειτουργίες και εξαιρετικά επεκτάσιμη βάση για την επόμενη εφαρμογή σας web.</value>
   </data>
   <data name="A powerful tool to keep your repositories in sync across platforms." xml:space="preserve">
-    <value>Ένα δυνατό εργαλείο για να διατηρείτε τα αποθήκευσή σας συγχρονισμένα μεταξύ πλατφορμών.</value>
+    <value>Ένα ισχυρό εργαλείο για να διατηρείτε τα αποθετήριά σας συγχρονισμένα μεταξύ πλατφορμών.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Μεταφράσεις με Τεχνητή Νοημοσύνη</value>
@@ -45,7 +44,7 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Κερδίστε περισσότερα με το Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Το Aiursoft Template είναι η απόλυτη μας επιλογή για εταιρικά έργα! Είναι φτιαγμένο για προγραμματιστές και είναι ελαφρύ αλλά και ισχυρό. Μπορούμε να παραλείψουμε όλο τον τυπικό κώδικα για την ταυτοποίηση και τη διαχείριση χρηστών.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -58,7 +57,7 @@
     <value>Αυτόματος</value>
   </data>
   <data name="Automated Sync" xml:space="preserve">
-    <value>Αυτόματη Συγχρονισμός</value>
+    <value>Αυτόματος Συγχρονισμός</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Αυτόματη Λειτουργία Σκούρου Θέματος</value>
@@ -70,16 +69,16 @@
     <value>Αυτόματη Διαχείριση Ζώνης Ώρας</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>Αυτόματη, τεχνητή νοημοσύνη μετάφραση σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Αυτόματη, AI-οδηγούμενη μετάφραση σε 28 γλώσσες.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες.</value>
   </data>
   <data name="Automatically mirror your Git repositories between GitHub, GitLab, and other providers." xml:space="preserve">
-    <value>Αυτόματα αντικατοπτρίστε τα αποθήκευμα Git σας μεταξύ GitHub, GitLab και άλλων παροχέων.</value>
+    <value>Αντικατοπτρίστε αυτόματα τα αποθετήρια Git σας μεταξύ GitHub, GitLab και άλλων παρόχων.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Επεξεργασία Υπόβαθρο Εργασίας</value>
+    <value>Επεξεργασία Εργασιών Παρασκηνίου</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>Δημιουργήστε το επόμενό σας μεγάλο πράγμα,</value>
@@ -88,7 +87,7 @@
     <value>Ενσωματωμένη Διαχείριση Χρηστών</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Διαθέτει υποστήριξη για Docker για απλούς και συνεκτικούς τρόπους μεταφοράς.</value>
+    <value>Διαθέτει υποστήριξη Docker για απλοποιημένες και συνεπείς αναπτύξεις.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Διαθέτει πλήρη υποστήριξη Docker για απλοποιημένες, συνεπείς και αξιόπιστες αναπτύξεις.</value>
@@ -97,7 +96,7 @@
     <value>Πληρέστερη Τεκμηρίωση</value>
   </data>
   <data name="Configure your mirrors once, and let the server handle the rest. Runs automatically on a schedule you define." xml:space="preserve">
-    <value>Ρυθμίστε τα κορυφαία σας μία φορά και αφήστε τον διακομιστή να διαχειριστεί το υπόλοιπο. Εκτελείται αυτόματα σύμφωνα με το πρόγραμμα που ορίσατε.</value>
+    <value>Ρυθμίστε τους αντικατοπτρισμούς σας μία φορά και αφήστε τον διακομιστή να διαχειριστεί τα υπόλοιπα. Εκτελείται αυτόματα σύμφωνα με το πρόγραμμα που ορίζετε.</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Έλεγχος Συνοχής</value>
@@ -109,9 +108,9 @@
     <value>Ιστοσελίδα Πίνακα Ελέγχου</value>
   </data>
   <data name="Detailed History" xml:space="preserve">
-    <value>Λεπτομερής Ιστορία</value>
+    <value>Λεπτομερές Ιστορικό</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει αυτόματα και εμφανίζει τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
@@ -121,7 +120,7 @@
     <value>Σε Docker για Ανάπτυξη</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Έτοιμο για εύκολη ανάπτυξη με Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Δυναμική Γραμμή Πλοήγησης</value>
@@ -133,7 +132,7 @@
     <value>Εύκολη εναλλαγή μεταξύ παρόχων όπως SQLite, MySQL, SQL Server και μιας βάσης δεδομένων στη μνήμη για δοκιμές.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Εύκολα γράψτε δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένη μοκινγκ και πραγματικές εξελίξεις HTTP αιτήσεων.</value>
+    <value>Γράψτε εύκολα δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένο mocking και προσομοίωση πραγματικών αιτημάτων HTTP.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Συχνές Ερωτήσεις</value>
@@ -142,7 +141,7 @@
     <value>Λειτουργίες</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση αβαρίων και προστασία της ιδιωτικότητας.</value>
+    <value>Διαθέτει ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar και προστασία της ιδιωτικότητας.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Διαθέτει ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar.</value>
@@ -160,7 +159,7 @@
     <value>Ξεκίνα</value>
   </data>
   <data name="Git Repository" xml:space="preserve">
-    <value>Git Repository</value>
+    <value>Αποθετήριο Git</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Μετάβαση στον πίνακα ελέγχου</value>
@@ -174,7 +173,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Ακολουθούν μερικές από τις απαντήσεις που ίσως ψάχνετε.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Αυτά έχουν να πουν οι προγραμματιστές από την κοινότητά μας.</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
@@ -211,7 +210,7 @@
     <value>Markdown σε HTML</value>
   </data>
   <data name="Mirror entire organizations or specific users. Configure intervals and storage paths easily." xml:space="preserve">
-    <value>Αντιγραφή ολόκληρων οργανώσεων ή συγκεκριμένων χρηστών. Διαμόρφωση εύκολα διαστήματος και διαδρομών αποθήκευσης.</value>
+    <value>Αντικατοπτρίστε ολόκληρους οργανισμούς ή συγκεκριμένους χρήστες. Διαμορφώστε εύκολα διαστήματα και διαδρομές αποθήκευσης.</value>
   </data>
   <data name="Mirroring" xml:space="preserve">
     <value>Αντιγραφή</value>
@@ -219,7 +218,7 @@
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Τα μοντέλα ελέγχονται στην πλευρά του πελάτη και του διακομιστή βάσει των σημειώσεων δεδομένων.</value>
   </data>
-  <data name="Monitor your mirror status with a comprehensive dashboard. See what&apos;s running, what failed, and why." xml:space="preserve">
+  <data name="Monitor your mirror status with a comprehensive dashboard. See what's running, what failed, and why." xml:space="preserve">
     <value>Παρακολουθήστε την κατάσταση των αντιγράφων σας με ένα εκτεταμένο πίνακα ελέγχου. Δείτε τι εκτελείται, τι απέτυχε και γιατί.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
@@ -247,10 +246,10 @@
     <value>Έτοιμοι να ασφαλίσετε τον κώδικά σας;</value>
   </data>
   <data name="Real-time Status" xml:space="preserve">
-    <value>Πραγματικός χρόνος Κατάσταση</value>
+    <value>Κατάσταση σε πραγματικό χρόνο</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Αποκρισιμό Σχεδιασμό</value>
+    <value>Προσαρμόσιμος Σχεδιασμός</value>
   </data>
   <data name="Reviews" xml:space="preserve">
     <value>Κριτικές</value>
@@ -268,28 +267,28 @@
     <value>Ασφαλής Πρόσβαση</value>
   </data>
   <data name="Secure, reliable, and fully automated." xml:space="preserve">
-    <value>Ασφαλής, αξιόπιστης και πλήρως αυτόματη.</value>
+    <value>Ασφαλές, αξιόπιστο και πλήρως αυτοματοποιημένο.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Έξυπνες Υπερκαλύψεις Ρυθμίσεων</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Έξυπνος σκούρος τρόπος που προσαρμόζεται στις ρυθμίσεις του συστήματος του χρήστη.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Έξυπνη λειτουργία σκούρου θέματος που προσαρμόζεται αυτόματα στις ρυθμίσεις συστήματος του χρήστη.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Ξεκινήστε ένα νέο έργο</value>
   </data>
   <data name="Start mirroring your repositories today and ensure your code is always backed up and accessible." xml:space="preserve">
-    <value>Ξεκινήστε την αντιγραφή των αποθεμάτων σας σήμερα και βεβαιωθείτε ότι ο κώδικάς σας είναι πάντα ασφαλής και προσβάσιμος.</value>
+    <value>Ξεκινήστε τον αντικατοπτρισμό των αποθετηρίων σας σήμερα και βεβαιωθείτε ότι ο κώδικάς σας έχει πάντα αντίγραφο ασφαλείας και είναι προσβάσιμος.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Υποστηρίζει και τις δύο μεταβλητές περιβάλλοντος και ρυθμίσεις που βασίζονται σε βάση δεδομένων, με αυτόματη προτεραιότητα προς τις μεταβλητές περιβάλλοντος για ομαλή αντικατάσταση.</value>
+    <value>Υποστηρίζει τόσο μεταβλητές περιβάλλοντος όσο και ρυθμίσεις που αποθηκεύονται στη βάση δεδομένων, με αυτόματη προτεραιότητα στις μεταβλητές περιβάλλοντος για απρόσκοπτη αντικατάσταση.</value>
   </data>
   <data name="Supports mirroring between GitHub, GitLab, and any standard Git server. Handles branches, tags, and commits." xml:space="preserve">
-    <value>Υποστηρίζει αντανακλάσεις μεταξύ GitHub, GitLab και οποιουδήποτε πρότυπου Git server. Διαχειρίζεται κλάδους, ετικέτες και commits.</value>
+    <value>Υποστηρίζει αντικατοπτρισμό μεταξύ GitHub, GitLab και οποιουδήποτε τυπικού διακομιστή Git. Διαχειρίζεται κλάδους, ετικέτες και commits.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Τεχνικός Υπεύθυνος</value>
@@ -342,7 +341,7 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Μπορείτε να λάβετε υποστήριξη από την κοινότητα μέσω των Συζητήσεων GitHub. Παρακαλούμε επισκεφτείτε την</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Θα χρειαστείτε το .NET 10 SDK, το npm και το αγαπημένο σας περιβάλλον ανάπτυξης (IDE), όπως το Visual Studio ή το JetBrains Rider. Μπορείτε να βρείτε τον πλήρη οδηγό ρύθμισης στην τεκμηρίωσή μας.</value>
   </data>
   <data name="faster" xml:space="preserve">
@@ -351,5 +350,4 @@
   <data name="for any inquiries or to report issues." xml:space="preserve">
     <value>για οποιαδήποτε ερώτηση ή για να αναφέρετε προβλήματα.</value>
   </data>
-
 </root>
