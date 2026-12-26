@@ -1,26 +1,27 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="A successful mirror round resets that repository's counter and, by default, mitigates its active incidents. Final resolution remains manual." xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A successful mirror round resets that repository&apos;s counter and, by default, mitigates its active incidents. Final resolution remains manual." xml:space="preserve">
     <value>تُعيد دورة النسخ المتطابق الناجحة عدّاد ذلك المستودع إلى الصفر، وتُخفّف، افتراضيًا، من حدة الحوادث النشطة فيه. ويظل الإغلاق النهائي يدويًا.</value>
   </data>
-  <data name="A successful mirror round resets that repository's counter. Recovery follows the incident's current severity: by default, sev4 is resolved automatically, while sev3 and sev2 are mitigated for manual final resolution." xml:space="preserve">
+  <data name="A successful mirror round resets that repository&apos;s counter. Recovery follows the incident&apos;s current severity: by default, sev4 is resolved automatically, while sev3 and sev2 are mitigated for manual final resolution." xml:space="preserve">
     <value>تعيد الجولة الناجحة للنسخ المتماثل عدّاد ذلك المستودع إلى الصفر. تتبع الاستعادة مستوى خطورة الحادثة الحالي: افتراضيًا، تُحلّ الحوادث من المستوى sev4 تلقائيًا، بينما تُخفَّف الحوادث من المستويين sev3 وsev2 تمهيدًا لحلّها نهائيًا يدويًا.</value>
   </data>
   <data name="Add rule" xml:space="preserve">
@@ -128,4 +129,5 @@
   <data name="The monitoring rules are invalid. Correct the JSON in Global Settings before synchronization can resume." xml:space="preserve">
     <value>قواعد المراقبة غير صالحة. صحّح JSON في الإعدادات العامة قبل استئناف المزامنة.</value>
   </data>
+
 </root>
